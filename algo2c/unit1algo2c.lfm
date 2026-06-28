@@ -1,0 +1,410 @@
+object Form1: TForm1
+  Left = 323
+  Height = 608
+  Top = 172
+  Width = 932
+  Align = alLeft
+  Caption = 'Form1'
+  ClientHeight = 608
+  ClientWidth = 932
+  DesignTimePPI = 120
+  LCLVersion = '4.8.0.0'
+  object Panel1: TPanel
+    Left = 8
+    Height = 488
+    Top = 64
+    Width = 192
+    Caption = 'Panel1'
+    ClientHeight = 488
+    ClientWidth = 192
+    TabOrder = 0
+    object btndashboard: TButton
+      Left = 10
+      Height = 39
+      Top = 10
+      Width = 166
+      Caption = 'DASHBOARD'
+      TabOrder = 0
+    end
+    object btnmatch: TButton
+      Left = 8
+      Height = 40
+      Top = 176
+      Width = 174
+      Caption = 'PRIORITY MATCHING'
+      TabOrder = 1
+    end
+    object btnstatistik: TButton
+      Left = 10
+      Height = 40
+      Top = 232
+      Width = 172
+      Caption = 'STATISTIK'
+      TabOrder = 2
+    end
+    object btnkeluar: TButton
+      Left = 40
+      Height = 32
+      Top = 304
+      Width = 102
+      Caption = 'KELUAR'
+      TabOrder = 3
+    end
+  end
+  object Label1: TLabel
+    Left = 248
+    Height = 25
+    Top = 16
+    Width = 395
+    Caption = 'SMART BLOOD DONATION SYSTEM'
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -20
+    Font.Name = 'Verdana'
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Panel2: TPanel
+    Left = 200
+    Height = 652
+    Top = 56
+    Width = 1072
+    ClientHeight = 652
+    ClientWidth = 1072
+    TabOrder = 1
+    object Dashboard: TGroupBox
+      Left = 10
+      Height = 400
+      Top = 10
+      Width = 700
+      Caption = 'Dashboard'
+      ClientHeight = 375
+      ClientWidth = 696
+      TabOrder = 0
+      object lbltotal: TLabel
+        Left = 16
+        Height = 20
+        Top = 16
+        Width = 140
+        Caption = 'Total Pendonor :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Height = -17
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object lblstok: TLabel
+        Left = 16
+        Height = 20
+        Top = 56
+        Width = 110
+        Caption = 'Stok Darah :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Height = -17
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object lbljadwal: TLabel
+        Left = 16
+        Height = 20
+        Top = 96
+        Width = 208
+        Caption = 'Jadwal Donor Terdekat :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Height = -17
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+    end
+    object MonitoringStok: TGroupBox
+      Left = 24
+      Height = 400
+      Top = 32
+      Width = 700
+      Caption = 'Monitoring Stok'
+      ClientHeight = 375
+      ClientWidth = 696
+      TabOrder = 1
+      object sgstok: TStringGrid
+        Left = 64
+        Height = 142
+        Top = 24
+        Width = 408
+        TabOrder = 0
+      end
+      object btnurutkan: TButton
+        Left = 216
+        Height = 48
+        Top = 192
+        Width = 150
+        Caption = 'URUTKAN STOK'
+        TabOrder = 1
+      end
+    end
+    object PrioMatch: TGroupBox
+      Left = 40
+      Height = 400
+      Top = 64
+      Width = 500
+      Caption = 'Priority Matching'
+      ClientHeight = 375
+      ClientWidth = 496
+      TabOrder = 2
+      object cbgoldar: TComboBox
+        Left = 176
+        Height = 28
+        Top = 16
+        Width = 125
+        ItemHeight = 20
+        TabOrder = 0
+      end
+      object Label7: TLabel
+        Left = 10
+        Height = 18
+        Top = 72
+        Width = 147
+        Caption = 'Jumlah Kebutuhan :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object Label8: TLabel
+        Left = 8
+        Height = 18
+        Top = 24
+        Width = 132
+        Caption = 'Golongan Darah :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object edtjumlah: TEdit
+        Left = 176
+        Height = 28
+        Top = 64
+        Width = 128
+        TabOrder = 1
+      end
+      object btnproses: TButton
+        Left = 96
+        Height = 31
+        Top = 120
+        Width = 94
+        Caption = 'PROSES'
+        TabOrder = 2
+      end
+      object HasilMatching: TMemo
+        Left = 32
+        Height = 168
+        Top = 184
+        Width = 288
+        Lines.Strings = (
+          'HasilMatching'
+        )
+        TabOrder = 3
+      end
+    end
+    object Statistik: TGroupBox
+      Left = 48
+      Height = 400
+      Top = 104
+      Width = 700
+      Caption = 'Statistik'
+      ClientHeight = 375
+      ClientWidth = 696
+      TabOrder = 3
+      object Chart1: TChart
+        Left = 10
+        Height = 270
+        Top = 10
+        Width = 422
+        AxisList = <        
+          item
+            Marks.LabelBrush.Style = bsClear
+            Minors = <>
+            Title.LabelFont.Orientation = 900
+            Title.LabelBrush.Style = bsClear
+          end        
+          item
+            Alignment = calBottom
+            Marks.LabelBrush.Style = bsClear
+            Minors = <>
+            Title.LabelBrush.Style = bsClear
+          end>
+        Title.Text.Strings = (
+          'TAChart'
+        )
+        object Chart1PieSeries1: TPieSeries
+        end
+      end
+    end
+    object Pendonor: TGroupBox
+      Left = 10
+      Height = 446
+      Top = 10
+      Width = 700
+      Caption = 'Pendonor'
+      ClientHeight = 421
+      ClientWidth = 696
+      TabOrder = 4
+      object lblnama: TLabel
+        Left = 10
+        Height = 18
+        Top = 50
+        Width = 132
+        Caption = 'Nama Pendonor :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object lblid: TLabel
+        Left = 10
+        Height = 18
+        Top = 10
+        Width = 104
+        Caption = 'ID Pendonor :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object lblgol: TLabel
+        Left = 10
+        Height = 18
+        Top = 88
+        Width = 132
+        Caption = 'Golongan Darah :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object lbljadwaldnr: TLabel
+        Left = 10
+        Height = 18
+        Top = 124
+        Width = 113
+        Caption = 'Jadwal Donor :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object lblriwayat: TLabel
+        Left = 10
+        Height = 18
+        Top = 168
+        Width = 71
+        Caption = 'Riwayat :'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        ParentFont = False
+      end
+      object edtid: TEdit
+        Left = 168
+        Height = 28
+        Top = 0
+        Width = 100
+        TabOrder = 0
+      end
+      object edtnama: TEdit
+        Left = 168
+        Height = 28
+        Top = 40
+        Width = 170
+        TabOrder = 1
+      end
+      object cbgol: TComboBox
+        Left = 168
+        Height = 28
+        Top = 78
+        Width = 165
+        ItemHeight = 20
+        TabOrder = 2
+      end
+      object DateTimePicker1: TDateTimePicker
+        Left = 168
+        Height = 28
+        Top = 121
+        Width = 105
+        CenturyFrom = 1941
+        MaxDate = 2958465
+        MinDate = -53780
+        TabOrder = 3
+        TrailingSeparator = False
+        TextForNullDate = 'NULL'
+        LeadingZeros = True
+        Kind = dtkDate
+        TimeFormat = tf24
+        TimeDisplay = tdHMS
+        DateMode = dmComboBox
+        Date = 46201
+        Time = 0.727778252316057
+        UseDefaultSeparators = True
+        HideDateTimeParts = []
+        MonthNames = 'Long'
+      end
+      object edtriwayat: TEdit
+        Left = 168
+        Height = 28
+        Top = 160
+        Width = 100
+        TabOrder = 4
+      end
+      object btnsimpan: TButton
+        Left = 40
+        Height = 40
+        Top = 214
+        Width = 94
+        Caption = 'SIMPAN'
+        Font.CharSet = ANSI_CHARSET
+        Font.Name = 'Verdana'
+        Font.Pitch = fpVariable
+        Font.Quality = fqDraft
+        Font.Style = [fsBold]
+        ParentFont = False
+        TabOrder = 5
+      end
+      object sgdatapendonor: TStringGrid
+        Left = 43
+        Height = 144
+        Top = 264
+        Width = 429
+        TabOrder = 6
+      end
+    end
+  end
+  object btndata: TButton
+    Left = 16
+    Height = 40
+    Top = 128
+    Width = 168
+    Caption = 'DATA PENDONOR'
+    TabOrder = 2
+  end
+  object btnstok: TButton
+    Left = 16
+    Height = 40
+    Top = 184
+    Width = 168
+    Caption = 'STOK'
+    TabOrder = 3
+  end
+end
